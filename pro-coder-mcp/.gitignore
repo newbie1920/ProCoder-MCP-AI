@@ -1,0 +1,9 @@
+node_modules/
+build/
+dist/
+.env
+.npm
+*.log
+memory.json
+*.key
+.DS_Store

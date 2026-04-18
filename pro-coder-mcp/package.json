@@ -1,0 +1,21 @@
+{
+  "name": "pro-coder-mcp",
+  "version": "1.0.0",
+  "description": "Pro Coder MCP Server - Thư ký, cố vấn kiến trúc và biên dịch lệnh",
+  "main": "build/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.19.1",
+    "typescript": "^5.0.0"
+  }
+}
